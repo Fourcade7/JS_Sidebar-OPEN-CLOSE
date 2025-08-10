@@ -1,0 +1,4 @@
+.shifted {
+  transform: translateX(300px); /* yoki offcanvas eni qanchalik bo‘lsa */
+  transition: transform 0.3s ease;
+}
